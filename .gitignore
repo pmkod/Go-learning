@@ -1,0 +1,12 @@
+.DS_Store
+
+# Binaires et artefacts de build / test Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage.html
