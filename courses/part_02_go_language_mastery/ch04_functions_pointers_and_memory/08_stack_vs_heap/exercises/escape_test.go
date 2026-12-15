@@ -34,6 +34,8 @@ func TestStackVsHeapFunctions(t *testing.T) {
 	}
 }
 
+var recordSink *Record
+
 func TestAllocations(t *testing.T) {
 	allocsStack := testing.AllocsPerRun(100, func() {
 		_ = ComputeOnStack(1, 2.0)
@@ -57,7 +59,7 @@ func TestAllocations(t *testing.T) {
 	}
 
 	allocsHeap := testing.AllocsPerRun(100, func() {
-		_ = ReturnPointerEscapes(1, 2.0)
+		recordSink = ReturnPointerEscapes(1, 2.0)
 	})
 	if allocsHeap < 1 {
 		t.Errorf("ReturnPointerEscapes a alloué %.0f fois, attendu >= 1", allocsHeap)

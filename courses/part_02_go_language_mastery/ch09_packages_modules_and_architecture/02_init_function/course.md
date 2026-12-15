@@ -207,4 +207,4 @@ func (s *Store) Close() error {
 
 - *The Go Programming Language Specification* — [Package initialization](https://go.dev/ref/spec#Package_initialization)
 - *Effective Go* — [The init function](https://go.dev/doc/effective_go#init)
-- *100 Go Mistakes and How to Avoid Them* (Teiva Harsanyi) — Mistake #4: *Overusing getters and setters* / Mistake #5: *Interface pollution* / Mistake #12: *Not knowing when to use `init` functions* (Mistake #12 dans l'édition Manning : *Project misorganization* / *init functions*)
+- *100 Go Mistakes and How to Avoid Them* (Teiva Harsanyi) — Chapitre 2 (Code and Project Organization : utilisation des fonctions `init`)

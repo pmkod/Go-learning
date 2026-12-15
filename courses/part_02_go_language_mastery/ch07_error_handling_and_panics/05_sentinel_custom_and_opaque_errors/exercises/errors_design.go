@@ -44,8 +44,8 @@ func IsTimeout(err error) bool {
 
 // Store simule un stockage d'éléments par utilisateur avec quota maximal.
 type Store struct {
-	limit          int
-	items          map[string][]string
+	limit           int
+	items           map[string][]string
 	simulateTimeout bool
 }
 
